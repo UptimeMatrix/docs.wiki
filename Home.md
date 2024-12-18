@@ -13,4 +13,4 @@
 
 --
 
-****[Discord bot docs](https://github.com/uptimematrix/docs/wiki/UptimeMatrix-Discord-Bot)**
+**[Discord bot docs](https://github.com/uptimematrix/docs/wiki/UptimeMatrix-Discord-Bot)**
