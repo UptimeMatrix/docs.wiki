@@ -4,10 +4,10 @@
 > [!NOTE]
 > These themes are **guaranteed** to be safe and to work with UptimeMatrix's dashboard.
 
-### [Spark](https://github.com/layeredy/uptimematrix-statuspage-spark/releases) by Layeredy: 
+### [Spark](https://github.com/layeredy/uptimematrix-statuspage-spark/releases) by [Layeredy](https://layeredy.com/): 
 [![image](https://github.com/user-attachments/assets/d9d92a65-beec-4bbd-a7d3-789a972329c9)](https://github.com/layeredy/uptimematrix-statuspage-spark/releases)
 
-### [Pulse](https://github.com/layeredy/uptimematrix-statuspage-pulse/releases) by Layeredy: 
+### [Pulse](https://github.com/layeredy/uptimematrix-statuspage-pulse/releases) by [Layeredy](https://layeredy.com/): 
 [![image](https://github.com/user-attachments/assets/e5d6f94e-794e-4009-9864-d34fda8f5136)](https://github.com/layeredy/uptimematrix-statuspage-spark/releases)
 
 ---
