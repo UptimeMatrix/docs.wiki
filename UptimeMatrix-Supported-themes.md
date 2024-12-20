@@ -20,6 +20,9 @@
 
 ## Unofficial Themes:
 > [!WARNING]
-> These themes have been verified to work with UptimeMatrix at one point, we do not guarantee they will work in newer versions of the dashboard and can not verify their safety after our first check. Always check the code before running. **All UptimeMatrix unofficial themes must be open-source.** | Report abuse to us via [issues](https://github.com/UptimeMatrix/docs/issues)
+> These themes have been verified to work with UptimeMatrix at one point, we do not guarantee they will work in newer versions of the dashboard and can not verify their safety. Always check the code before running. **All UptimeMatrix unofficial themes must be open-source.** | Report abuse to us via [issues](https://github.com/UptimeMatrix/docs/issues)
 
-### No themes yet, maybe you'll be the first! :eyes:
+### [Andromeda](https://github.com/layeredy/uptimematrix-statuspage-pulse/releases) by [Razvan M.](https://github.com/iRazvan2745): 
+![image](https://github.com/user-attachments/assets/5a8ac501-7b67-487b-bfcc-6ff2b8c88755)
+
+### Created a theme? Create an issue suggesting us add you to this list!
