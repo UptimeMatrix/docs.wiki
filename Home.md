@@ -18,3 +18,7 @@
 ---
 
 **[Discord bot docs](https://github.com/uptimematrix/docs/wiki/UptimeMatrix-Discord-Bot)**
+
+---
+
+**[Translation docs](https://github.com/UptimeMatrix/docs/wiki/Translation-documentation)**
