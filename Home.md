@@ -22,3 +22,7 @@
 ---
 
 **[Translation docs](https://github.com/UptimeMatrix/docs/wiki/Translation-documentation)**
+
+---
+
+**[Self hosting the dashboard](https://github.com/UptimeMatrix/docs/wiki/Self-hosting-the-dashboard)**
